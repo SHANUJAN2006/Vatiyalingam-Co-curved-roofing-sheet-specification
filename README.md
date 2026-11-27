@@ -1,17 +1,19 @@
-# Vaitiyalingam & Co - Curved Roofing Sheet Specification & Quotation System
+# Vaitiyalingam & Co - Customer-Friendly Curved Roofing Sheet Specification System
 
-A specialized web application developed for **Vaitiyalingam & Co** to automate the measurement, arc calculation, visual design preview, and price estimation of custom curved roofing sheets.
+An interactive, **customer-friendly HTML web application** built for **Vaitiyalingam & Co** that helps customers easily visualize curved roofing sheet designs, check exact measurements, and calculate total prices instantly.
 
 ## Key Features
-- **Accurate Arc & Dimension Calculation:** Calculates exact curved sheet length, arc rise, span, and extra bending margins based on a standard **2.8 ft** sheet width.
-- **Visual Design Specification:** Generates clear sheet design previews and structural dimensions for manufacturing accuracy.
-- **Automated Price & Quotation Estimator:** Instantly calculates total material cost, bending charges, and required sheet quantity per foot.
-- **Color & Customer Details:** Supports color selection and generates ready-to-share customer quotations.
+- **Customer-Friendly HTML Interface:** Designed with simple, clear layouts so customers can easily understand sheet designs, dimensions, and pricing without technical confusion.
+- **Visual Design Preview:** Shows how the curved roofing sheet will look based on the entered length, width, and bend height (rise).
+- **Accurate Arc & Bending Calculation:** Automatically calculates curved arc length, bending margins, and total sheets required.
+- **Instant Price & Quotation Estimator:** Displays clear per-foot rates, bending charges, and final cost breakdown for customers.
 
 ## How It Works
-1. Enter the roof dimensions (span, rise, length, and required width).
-2. Select the roofing sheet color and per-foot rate.
-3. The system automatically computes the exact curved arc length, bending allowance, number of sheets needed, and total price.
+1. Enter the required roofing length, width, and curve/bend measurements.
+2. Select the preferred sheet color and rate.
+3. Instantly view the visual sheet design, exact bending measurements, and total price estimate.
+
+
 
 ## Live Web App
 Access the calculator here: https://lnkd.in/gi8vWxpq
