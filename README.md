@@ -16,5 +16,7 @@ An interactive, **customer-friendly HTML web application** built for **Vaitiyali
 
 
 ## Live Web App
-Access the calculator here: https://lnkd.in/gi8vWxpq
+Access the calculator here linkedin: https://lnkd.in/gi8vWxpq
+
+github link https://shanujan2006.github.io/Vatiyalingam-Co-curved-roofing-sheet-specification/
 
